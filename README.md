@@ -8,36 +8,40 @@
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-fabioramos.com.ar-0A66C2?style=for-the-badge&logo=googlechrome&logoColor=white)](https://www.fabioramos.com.ar/)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-fabioramosnic-0A66C2?style=for-the-badge)](https://www.linkedin.com/in/fabioramosnic)
+[![YouTube](https://img.shields.io/badge/YouTube-@fabioramostech-FF0000?style=for-the-badge&logo=youtube&logoColor=white)](https://www.youtube.com/@fabioramostech)
 [![Email](https://img.shields.io/badge/Email-fabioramosnic%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:fabioramosnic@gmail.com)
 
 </div>
 
 I build production web products end to end: architecture, product design, implementation, integrations and deployment. 5+ years across modern web apps, B2B/SaaS products and enterprise banking systems, where I tuned SQL and stored procedures for up to 60% faster financial reports.
 
+I also ship small tools when I hit a real friction — for myself or for others — because identifying a problem and closing it with software is part of how I work.
+
 ---
 
 ### 🛠️ Stack
 
-**Core:** TypeScript · JavaScript · React · Next.js · Supabase · SQL · PostgreSQL
+**Core:** TypeScript · JavaScript · React · Next.js · Node.js · Supabase · SQL · PostgreSQL
 
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
 ![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
 ![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white)
+![Node.js](https://img.shields.io/badge/Node.js-5FA04E?style=flat-square&logo=nodedotjs&logoColor=white)
 ![Supabase](https://img.shields.io/badge/Supabase-3FCF8E?style=flat-square&logo=supabase&logoColor=white)
 ![SQL](https://img.shields.io/badge/SQL-336791?style=flat-square)
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
 
-**Backend / Data:** Node.js · Express · REST APIs · MongoDB · T-SQL · Sybase
+**Backend / Data:** Express · REST APIs · MongoDB · T-SQL · Sybase · Redis / Upstash
 
-![Node.js](https://img.shields.io/badge/Node.js-5FA04E?style=flat-square&logo=nodedotjs&logoColor=white)
 ![Express](https://img.shields.io/badge/Express-000000?style=flat-square&logo=express&logoColor=white)
 ![REST APIs](https://img.shields.io/badge/REST_APIs-6E40C9?style=flat-square&logo=openapiinitiative&logoColor=white)
 ![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white)
 ![T-SQL](https://img.shields.io/badge/T--SQL-CC2927?style=flat-square)
 ![Sybase](https://img.shields.io/badge/Sybase-1F6FB2?style=flat-square&logo=sap&logoColor=white)
+![Redis](https://img.shields.io/badge/Redis%20%2F%20Upstash-DC382D?style=flat-square&logo=redis&logoColor=white)
 
-**Also:** Tailwind CSS · shadcn/ui · Zustand · Vercel · Playwright · PowerBuilder · SOAP
+**Also:** Tailwind CSS · shadcn/ui · Zustand · Vercel · Playwright · PowerBuilder · SOAP · a11y · SEO
 
 ![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white)
 ![shadcn/ui](https://img.shields.io/badge/shadcn%2Fui-000000?style=flat-square&logo=shadcnui&logoColor=white)
@@ -58,8 +62,8 @@ I build production web products end to end: architecture, product design, implem
     </td>
     <td valign="top">
       <img src="assets/volleymanager-icon.png" width="28" height="28" align="left" alt="Volley Manager icon">&nbsp;<b><a href="https://www.volleymanager.app/">Volley Manager</a></b><br><br>
-      Production SaaS/PWA for a professional volleyball club in Bolivia. Handles athletes, staff, attendance, payments and access control, plus coaching tools such as an interactive scouting court and voice-based scouting.<br><br>
-      📊 <b>~700 athletes</b> · <b>~80% less manual work</b> · <b>165K+ requests/week with 99.9% success</b> · <b>15K+ visits since July 2026</b><br><br>
+      Production SaaS/PWA for a professional volleyball club in Bolivia. Handles athletes, staff, attendance, payments and access control, plus coaching tools such as an interactive scouting court, an AI assistant and voice-based scouting.<br><br>
+      📊 <b>~800 athletes</b> · <b>~80% less manual work</b> · <b>165K+ requests/week with 99.9% success</b> · <b>15K+ visits since July 2026</b><br><br>
       <code>Next.js</code> <code>TypeScript</code> <code>Supabase</code>
     </td>
   </tr>
@@ -74,22 +78,29 @@ I build production web products end to end: architecture, product design, implem
       <code>Next.js</code> <code>TypeScript</code> <code>Supabase</code>
     </td>
   </tr>
-  <tr>
-    <td width="40%" align="center" valign="middle">
-      <a href="https://www.txtgent.tech/"><img src="assets/txtgent-preview.jpg" width="320" alt="TxtGent preview"></a>
-    </td>
-    <td valign="top">
-      <img src="assets/txtgent-icon.png" width="28" height="28" align="left" alt="TxtGent icon">&nbsp;<b><a href="https://www.txtgent.tech/">TxtGent</a></b><br><br>
-      Builds structured <code>.txt</code> documents from configurable templates, with a live preview and one-click download.<br><br>
-      <code>React</code> <code>TypeScript</code> <code>Vite</code>
-    </td>
-  </tr>
 </table>
 
-**More work:** [legacy-ux-helper](https://github.com/NicLen17/legacy-ux-helper) · [utility-tool](https://github.com/NicLen17/utility-tool) · [La Leyenda](https://github.com/NicLen17/la-leyenda) · [MVP to Pro talk](https://niclen17.github.io/Lightning-Talk-MVP-to-PRO/)
+---
+
+### 🧰 Tools I needed, so I built them
+
+Tools I built after hitting a real friction — for clients, teammates, or myself.
+
+| | Tool | Problem → fix |
+|---|---|---|
+| 1 | **[TxtGent](https://www.txtgent.tech/)** | Designing fixed-width `.txt` layouts by hand is error-prone → browser tool with typed fields, templates and live preview (data never leaves your machine). |
+| 2 | **[Better Audio UX](https://github.com/NicLen17/better-audio-ux)** | Switching outputs / muting apps on Windows 11 takes too many clicks → compact tray HUD (C# / WPF / .NET 10). |
+| 3 | **[Legacy UX Helper](https://github.com/NicLen17/legacy-ux-helper)** | Legacy UIs hide what is clickable → Chrome extension that highlights actionable elements without layout shift (100% local). |
+| 4 | **[Utility Tool](https://github.com/NicLen17/utility-tool)** | Online converters push uploads, limits and paywalls → local-first suite for images, video, audio, PDFs and dev utilities. |
+
+---
+
+### 🎤 Talk
+
+**[De MVP a Pro](https://niclen17.github.io/Lightning-Talk-MVP-to-PRO/)** — Lightning Talk at UTN (UI/UX). Building Volley Manager’s scouting module in public: when a denser interface is the better experience for an expert user. · [Repo](https://github.com/NicLen17/Lightning-Talk-MVP-to-PRO)
 
 ---
 
 ### 📫 Links
 
-🌐 [fabioramos.com.ar](https://www.fabioramos.com.ar/) · 💼 [LinkedIn](https://www.linkedin.com/in/fabioramosnic) · ✉️ [fabioramosnic@gmail.com](mailto:fabioramosnic@gmail.com)
+🌐 [fabioramos.com.ar](https://www.fabioramos.com.ar/) · 💼 [LinkedIn](https://www.linkedin.com/in/fabioramosnic) · ▶️ [YouTube](https://www.youtube.com/@fabioramostech) · ✉️ [fabioramosnic@gmail.com](mailto:fabioramosnic@gmail.com)
