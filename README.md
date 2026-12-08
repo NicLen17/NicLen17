@@ -20,13 +20,13 @@ I build SaaS products that run in production — architecture, product design, i
       <a href="https://www.volleymanager.app/"><img src="assets/volleymanager-card.webp" width="100%" alt="Volley Manager — The whole club. One platform."></a>
     </td>
     <td valign="middle">
-      <h3><a href="https://www.volleymanager.app/">Volley Manager</a></h3>
+      <h3><a href="https://www.volleymanager.app/">Volley Manager</a>&nbsp;<img src="assets/volleymanager-icon.webp" width="26" height="26" align="top" alt=""></h3>
       Production SaaS/PWA running a professional volleyball club in Bolivia: athletes, staff, attendance, payments and access control, plus an interactive scouting court, voice-based scouting and an AI assistant.<br><br>
       <b>800+</b> athletes managed<br>
       <b>~80%</b> less manual work<br>
       <b>15K+</b> visits since July 2026<br><br>
       <code>Next.js</code> <code>TypeScript</code> <code>Supabase</code> <code>PWA</code><br><br>
-      <a href="https://www.volleymanager.app/"><b>volleymanager.app ↗</b></a>
+      <a href="https://www.volleymanager.app/"><b>volleymanager.app →</b></a><br><br>
     </td>
   </tr>
   <tr>
@@ -34,13 +34,13 @@ I build SaaS products that run in production — architecture, product design, i
       <a href="https://www.expologic.online/"><img src="assets/expologic-card.webp" width="100%" alt="ExpoLogic — Software for cultural fairs."></a>
     </td>
     <td valign="middle">
-      <h3><a href="https://www.expologic.online/">ExpoLogic</a></h3>
+      <h3><a href="https://www.expologic.online/">ExpoLogic</a>&nbsp;<img src="assets/expologic-icon.webp" width="26" height="26" align="top" alt=""></h3>
       Multi-tenant SaaS for cultural fairs and artisan markets: interactive stand maps, reservations and waitlists, exhibitor pages and a 24/7 virtual fair.<br><br>
       <b>2 clicks</b> to book a stand<br>
       <b>2 pilot clients</b>, moving to production<br>
       <b>1 of 11</b> university finalists at Emprende U, among 300+ projects<br><br>
       <code>Next.js</code> <code>TypeScript</code> <code>Supabase</code><br><br>
-      <a href="https://www.expologic.online/"><b>expologic.online ↗</b></a>
+      <a href="https://www.expologic.online/"><b>expologic.online →</b></a><br><br>
     </td>
   </tr>
   <tr>
@@ -48,13 +48,13 @@ I build SaaS products that run in production — architecture, product design, i
       <a href="https://www.txtgent.tech/"><img src="assets/txtgent-card.webp" width="100%" alt="TxtGent — Fixed-width files, column by column."></a>
     </td>
     <td valign="middle">
-      <h3><a href="https://www.txtgent.tech/">TxtGent</a></h3>
+      <h3><a href="https://www.txtgent.tech/">TxtGent</a>&nbsp;<img src="assets/txtgent-icon.webp" width="26" height="26" align="top" alt=""></h3>
       Browser tool to design fixed-width <code>.txt</code> layouts for banking and legacy-system integrations: typed fields, reusable templates and a live preview before you download.<br><br>
       <b>5</b> field types, header · body · footer<br>
       <b>100%</b> in-browser — data never leaves your machine<br>
       <b>Free</b>, no sign-up<br><br>
       <code>React</code> <code>TypeScript</code> <code>Vite</code><br><br>
-      <a href="https://www.txtgent.tech/"><b>txtgent.tech ↗</b></a>
+      <a href="https://www.txtgent.tech/"><b>txtgent.tech →</b></a><br><br>
     </td>
   </tr>
 </table>
